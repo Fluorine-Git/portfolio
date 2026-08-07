@@ -18,17 +18,50 @@ export default function App()
 
       <main>
         <section id="hero" className="hero-section">
-          <h1>Hello World! I'm <span className="highlight">Cedric Florin</span></h1>
-          <div className="hero-buttons">
-            <a href="#projects" className="btn primary-btn">View My Work</a>
-            <a href="#contact" className="btn secondary-btn">Contact Me</a>
+
+          <div className="hero-grid">
+
+            <div className="hero-card hero-image-card">
+              <img
+                src="https://via.placeholder.com/400x400"
+                alt="Cedric Florin"
+                className="hero-avatar"
+              />
+            </div>
+
+            <div className="hero-card hero-intro-card">
+              <p className="hero-greeting">Hello World!</p>
+              <h1>I'm <span className="highlight">Cedric Florin</span></h1>
+              <p className="hero-description">
+                Insert Description
+              </p>
+              <div className="hero-buttons">
+                <a href="#projects" className="btn primary-btn">View Work</a>
+                <a href="#contact" className="btn secondary-btn">Contact</a>
+              </div>
+            </div>
+
+            <div className="hero-card hero-education-card">
+              <h2 className="education-title">Education</h2>
+              <div className="education-details">
+                <div>
+                  <img
+                    src="https://via.placeholder.com/50x50"
+                    alt="logo"
+                    className="admu-logo"
+                  />
+                  <h3>BS Computer Science</h3>
+                  <p>Ateneo de Manila Univesity | 2024 - 2028</p>
+                </div>
+              </div>
+            </div>
+
           </div>
         </section>
 
         <section id="about" className="section">
           <h2>About Me</h2>
-          <p>I first became interesting in coding because of robots. I wanted to know how they move and think.
-            But then I switched to a more normal CS path out of convenience. But my interest in robotics hasn't stopped.</p>
+          <p>Place About me.</p>
         </section>
 
         <section id="projects" className="section">
