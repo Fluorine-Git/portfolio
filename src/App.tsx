@@ -59,9 +59,34 @@ export default function App()
           </div>
         </section>
 
-        <section id="about" className="section">
-          <h2>About Me</h2>
-          <p>Place About me.</p>
+        <section id="about" className="about-section">
+          <div className="about-grid">
+            
+            <div className="about-header-card">
+              <h2>About Me</h2>
+            </div>
+
+            <div className="about-card about-bio-card">
+              <p className="about-lead">
+                insert
+              </p>
+              <p>
+                insert
+              </p>
+            </div>
+
+            <div className="about-card about-facts-card">
+              <div className="fact-item">
+                <span className="fact-label">Focus</span>
+                <span className="fact-value">Insert</span>
+              </div>
+              <div className="fact-item">
+                <span className="fact-label">Interests</span>
+                <span className="fact-value">Insert</span>
+              </div>
+            </div>
+
+          </div>
         </section>
 
         <section id="projects" className="section">
