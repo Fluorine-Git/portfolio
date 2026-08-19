@@ -89,16 +89,63 @@ export default function App()
           </div>
         </section>
 
-        <section id="projects" className="section">
-          <h2>Projects</h2>
-          <div className="projects-container">
+        <section id="projects" className="projects-section">
+          <div className="projects-grid">
 
-            <article className="project-card-placeholder">
-              <h3>Project Title</h3>
-              <p>Project Description</p>
-            </article>
+            <div className="projects-header-card">
+              <h2>Featured Projects</h2>
+            </div>
+
+            <div className="project-card">
+              <div className="project-info">
+                <span className="project-tag">HTML | CSS | React</span>
+                <h3>Portfolio Website</h3>
+                <p>Insert Short Descirption</p>
+                <div className="project-links">
+                  <a href="#" className="project-btn">Live Demo</a>
+                  <a href="#" className="project-btn">GitHub</a>
+                </div>
+              </div>
+            </div>
+
+            <div className="project-card">
+              <div className="project-info">
+                <span className="project-tag">HTML | CSS | Python | Django</span>
+                <h3>Commongrounds</h3>
+                <p>Insert Short Descirption</p>
+                <div className="project-links">
+                  <a href="#" className="project-btn">Live Demo</a>
+                  <a href="#" className="project-btn">GitHub</a>
+                </div>
+              </div>
+            </div>
+
+            <div className="project-card">
+              <div className="project-info">
+                <span className="project-tag">C++ | Arduino</span>
+                <h3>Hands-On Pong</h3>
+                <p>Insert Short Descirption</p>
+                <div className="project-links">
+                  <a href="#" className="project-btn">Live Demo</a>
+                  <a href="#" className="project-btn">GitHub</a>
+                </div>
+              </div>
+            </div>
+
+            <div className="project-card">
+              <div className="project-info">
+                <span className="project-tag">Python</span>
+                <h3>Terminal Wordle</h3>
+                <p>Insert Short Descirption</p>
+                <div className="project-links">
+                  <a href="#" className="project-btn">Live Demo</a>
+                  <a href="#" className="project-btn">GitHub</a>
+                </div>
+              </div>
+            </div>
 
           </div>
+
         </section>
 
         <section id="skills" className="section">

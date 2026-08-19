@@ -188,18 +188,16 @@ main, .site-footer {
   margin: 0;
 }
 
-/* Edge-to-Edge Grid Container */
 .about-grid {
   display: grid;
-  grid-template-columns: 1.5fr 1fr; /* 60/40 Split below header */
-  grid-template-rows: auto 1fr;     /* Header auto height, content fills remainder */
+  grid-template-columns: 1.5fr 1fr;
+  grid-template-rows: auto 1fr;
   width: 100%;
   min-height: 100vh;
   gap: 0;
   border-bottom: 2px solid var(--color-white);
 }
 
-/* 1. Full-Width Header Banner */
 .about-header-card {
   grid-column: 1 / -1;
   padding: 1.25rem 3rem;
@@ -219,7 +217,6 @@ main, .site-footer {
   color: var(--color-black);
 }
 
-/* Base Card Block */
 .about-card {
   padding: 3rem;
   background-color: var(--color-black);
@@ -229,7 +226,6 @@ main, .site-footer {
   transition: background-color 0.25s ease, color 0.25s ease;
 }
 
-/* 2. Bottom Left: Bio Block */
 .about-bio-card {
   border-right: 2px solid var(--color-white);
   gap: 1.5rem;
@@ -250,7 +246,6 @@ main, .site-footer {
   transition: color 0.25s ease;
 }
 
-/* 3. Bottom Right: Facts Block */
 .about-facts-card {
   gap: 2rem;
 }
@@ -284,6 +279,144 @@ main, .site-footer {
   transition: color 0.25s ease;
 }
 
+.projects-section {
+  min-height: 100vh;
+  min-height: 100dvh;
+  width: 100%;
+  display: flex;
+  padding: 0;
+  margin: 0;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto 1fr 1fr;
+  width: 100%;
+  min-height: 100vh;
+  gap: 0;
+  border-bottom: 2px solid var(--color-white);
+}
+
+.projects-header-card {
+  grid-column: 1 / -1;
+  padding: 1.25rem 3rem;
+  background-color: var(--color-yellow);
+  border-bottom: 2px solid var(--color-white);
+}
+
+.projects-header-card h2 {
+  font-size: clamp(1.5rem, 2.5vw, 2.2rem);
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--color-black);
+}
+
+.project-card {
+  background-color: var(--color-black);
+  padding: 3rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-right: 2px solid var(--color-white);
+  border-bottom: 2px solid var(--color-white);
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.project-card:nth-child(3),
+.project-card:nth-child(5) {
+  border-right: none;
+}
+
+.project-tag {
+  font-size: 0.85rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--color-yellow);
+  margin-bottom: 0.5rem;
+  display: inline-block;
+  transition: color 0.25s ease;
+}
+
+.project-card h3 {
+  font-size: 1.6rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  color: var(--color-white);
+  margin-bottom: 0.75rem;
+  transition: color 0.25s ease;
+}
+
+.project-card p {
+  color: var(--text-muted);
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+  transition: color 0.25s ease;
+}
+
+.project-links {
+  display: flex;
+  gap: 1rem;
+}
+
+.project-btn {
+  font-size: 0.85rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  text-decoration: none;
+  color: var(--color-white);
+  padding: 0.5rem 1rem;
+  border: 2px solid var(--color-white);
+  background-color: transparent;
+  transition: all 0.2s ease;
+}
+
+.project-card:hover h3,
+.project-card:hover p,
+.project-card:hover .project-tag {
+  color: var(--color-black);
+}
+.project-card:hover .project-btn {
+  border-color: var(--color-black);
+  color: var(--color-black);
+}
+
+.project-card:nth-child(2):hover {
+  background-color: var(--color-pink);
+}
+
+.project-card:nth-child(3):hover {
+  background-color: var(--color-yellow);
+}
+
+.project-card:nth-child(4):hover {
+  background-color: var(--color-blue);
+}
+
+.project-card:nth-child(5):hover {
+  background-color: var(--color-red);
+}
+
+.project-btn:hover {
+  background-color: var(--color-black) !important;
+  color: var(--color-white) !important;
+}
+
+@media (max-width: 768px) {
+  .projects-grid {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+  }
+
+  .project-card {
+    border-right: none;
+    padding: 2rem;
+  }
+}
 /* @media (max-width: 768px) {
     .site-header {
         position: relative;
